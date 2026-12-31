@@ -1,5 +1,5 @@
-# my-ict-portfolio
-my lab assignments
+# ICT-LAB-PORTFOLIO-2026-CE-112
+My lab assignments
 ## MS WORD
  Lab Task 1
 
